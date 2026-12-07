@@ -29,7 +29,12 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  reactStrictMode:false
+  reactStrictMode:false,
+  outputFileTracingIncludes: {
+    '/': [
+      'vibecode-starters/starters-main/**/*',
+    ],
+  },
 };
 
 export default nextConfig;
